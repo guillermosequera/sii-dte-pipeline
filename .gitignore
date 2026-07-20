@@ -1,0 +1,37 @@
+# Bytecode y cachés de Python
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Variables de entorno y credenciales (NUNCA subir)
+.env
+.env.local
+.env.*.local
+credentials.json
+token.json
+
+# Perfil persistente del navegador (contiene sesión SII viva)
+perfil_bot_sii/
+# Otros perfiles de navegador
+*profile*/
+User Data/
+
+# Salida generada
+Pdfs_Generados/
+*.pdf
+
+# Entornos virtuales
+venv/
+.venv/
+
+# IDE / editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
